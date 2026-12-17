@@ -16,3 +16,6 @@ I have certificates in React and Python. I am studying Power BI now.
 - [react-basics-learning](https://github.com/lchen0920/react-basics-learning) — a small React learning project.
 
 [LinkedIn](https://www.linkedin.com/in/wintonchen)
+
+Languages: English, Mandarin (native), Fuzhounese (intermediate).
+
